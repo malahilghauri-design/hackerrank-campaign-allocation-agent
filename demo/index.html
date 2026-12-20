@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campaign Allocation Agent by Malahil Ghauri</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial Black,Arial,sans-serif;background:#111827;color:#f9fafb;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(#facc1522 1px,transparent 1px),linear-gradient(90deg,#facc1522 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.glow{position:fixed;width:46vw;height:46vw;border-radius:50%;filter:blur(100px);opacity:.32;pointer-events:none;animation:drift 13s ease-in-out infinite alternate}
+.g1{background:#facc15;right:-14vw;top:-16vw}.g2{background:#38bdf8;left:-18vw;bottom:-22vw;animation-delay:-6s}
+@keyframes drift{to{transform:translate(-5vw,5vh) scale(1.14)}}
+main{position:relative;max-width:1160px;margin:auto;padding:30px 22px 72px}
+.top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#aeb8c6;font-size:13px;letter-spacing:.13em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;padding:52px 0 30px}
+h1{font-size:clamp(44px,7vw,82px);line-height:.96;margin:0 0 16px}h1 em{font-style:normal;color:#facc15}
+.tag{font-size:clamp(19px,2.6vw,27px);line-height:1.45;color:#aeb8c6;margin:0}
+.scene{background:#1f2937dd;border:2px solid #facc1555;border-radius:6px;padding:20px;box-shadow:0 28px 70px #facc1530;animation:float 6s ease-in-out infinite}
+.scene svg{width:100%;height:auto;display:block}.scene p{text-align:center;font-weight:700;color:#facc15;margin:8px 0 2px;font-size:18px}
+@keyframes float{50%{transform:translateY(-8px)}}
+.dash{stroke-dasharray:14 10;animation:dash 2.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-48}}
+.pulse{transform-origin:center;animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}
+.spin{transform-origin:160px 155px;animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.tilt{transform-origin:160px 120px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{50%{transform:rotate(3deg)}}
+.rise{transform-origin:bottom;animation:rise 2.8s ease-in-out infinite}@keyframes rise{50%{transform:scaleY(.82)}}
+.scan{animation:scan 3.4s ease-in-out infinite}@keyframes scan{50%{transform:translateY(165px)}}
+.q{padding:24px;border-left:7px solid #38bdf8;background:#1f2937dd;border-radius:6px;font-size:19px;line-height:1.65}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin:26px 0}
+.card{padding:22px;background:#1f2937dd;border:1px solid #facc1544;border-top:7px solid var(--c);border-radius:6px;transition:.3s}
+.card:hover{transform:translateY(-7px) rotate(-.5deg);box-shadow:0 22px 48px #facc1533}
+.card span{color:#aeb8c6;text-transform:uppercase;letter-spacing:.1em;font-size:12px}.card strong{display:block;font-size:34px;margin:10px 0 6px;color:var(--c)}.card small{color:#aeb8c6;font-size:15px}
+h2{font-size:34px;margin:42px 0 18px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.step{padding:22px;border-radius:6px;background:linear-gradient(150deg,var(--c),#38bdf8);color:#fff;min-height:145px;transition:.3s}
+.step:hover{transform:translateY(-6px) scale(1.02)}.step b{font-size:42px;opacity:.55}.step h3{font-size:22px;margin:10px 0 0}
+table{width:100%;border-collapse:collapse;background:#1f2937dd;border-radius:6px;overflow:hidden}
+th,td{padding:16px;text-align:left;border-bottom:1px solid #facc1533}th{background:#facc15;color:#fff}tr:hover td{background:#38bdf818}
+.limit{margin-top:34px;padding:22px;border:2px dashed #f472b6;background:#1f2937dd;border-radius:6px;line-height:1.65}
+footer{margin-top:42px;color:#aeb8c6;line-height:1.7}footer a{color:#facc15;font-weight:700}
+.reveal{opacity:0;transform:translateY(24px);transition:.75s}.reveal.on{opacity:1;transform:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body><div class="glow g1"></div><div class="glow g2"></div><main>
+<div class="top"><span>Malahil Ghauri</span><span>BS Artificial Intelligence student</span><span>Measured results, honest limits</span></div>
+<section class="hero"><div><h1>Campaign Allocation Agent</h1><p class="tag">A hard lesson in what judges actually score.</p></div>
+<div class="scene"><svg viewBox="0 0 320 310" role="img" aria-label="bars illustration"><rect class="rise" x="35" y="160" width="34" height="70" rx="6" fill="#facc15" style="animation-delay:0.0s"/><rect class="rise" x="83" y="110" width="34" height="120" rx="6" fill="#38bdf8" style="animation-delay:0.15s"/><rect class="rise" x="131" y="135" width="34" height="95" rx="6" fill="#f472b6" style="animation-delay:0.3s"/><rect class="rise" x="179" y="65" width="34" height="165" rx="6" fill="#facc15" style="animation-delay:0.44999999999999996s"/><rect class="rise" x="227" y="25" width="34" height="205" rx="6" fill="#38bdf8" style="animation-delay:0.6s"/><rect class="rise" x="275" y="90" width="34" height="140" rx="6" fill="#f472b6" style="animation-delay:0.75s"/></svg><p>The score, and the lesson inside it</p></div></section>
+<section class="q reveal"><b>Research question.</b> What happens when a solver is correct looking but shows no agent orchestration, prompts, traces or evaluation?</section>
+<section class="grid reveal"><article class="card" style="--c:#facc15"><span>Final rank</span><strong>3963 / 4448</strong><small>honest result</small></article><article class="card" style="--c:#38bdf8"><span>Score</span><strong>32.3 / 100</strong><small>final</small></article><article class="card" style="--c:#f472b6"><span>Output CSV</span><strong>16.4 / 30</strong><small>strongest part</small></article><article class="card" style="--c:#facc15"><span>Lesson</span><strong>Show the work</strong><small>prompts, traces, evaluation</small></article></section>
+<h2 class="reveal">How it works</h2><section class="steps reveal"><article class="step" style="--c:#facc15"><b>01</b><h3>Read campaigns</h3></article><article class="step" style="--c:#38bdf8"><b>02</b><h3>Allocate budget</h3></article><article class="step" style="--c:#f472b6"><b>03</b><h3>Check constraints</h3></article><article class="step" style="--c:#facc15"><b>04</b><h3>Write the output</h3></article></section>
+<h2 class="reveal">Measured comparison</h2><section class="reveal"><table><tr><th>Method or set</th><th>Result</th><th>Reading</th></tr><tr><td>Transcript</td><td><b>0.6 of 10</b></td><td>Thin</td></tr><tr><td>Interview</td><td><b>11.7 of 30</b></td><td>Brief came late</td></tr><tr><td>Output CSV</td><td><b>16.4 of 30</b></td><td>Strongest</td></tr><tr><td>Code zip</td><td><b>3.6 of 30</b></td><td>No orchestration shown</td></tr></table></section>
+<section class="limit reveal"><b>Honest limits.</b> The low rank is reported plainly. PASS 500 of 500 was consistency, not correctness.</section>
+<footer>Built and measured by Malahil Ghauri, BS AI student at The Islamia University of Bahawalpur. Code, docs, claims ledger and reproduction notes live in the repository.<br>
+<a href="https://github.com/malahilghauri-design/hackerrank-campaign-allocation-agent">github.com/malahilghauri-design/hackerrank-campaign-allocation-agent</a></footer></main>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body></html>
