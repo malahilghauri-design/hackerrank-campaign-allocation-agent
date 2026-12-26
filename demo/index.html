@@ -1,49 +1,157 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Campaign Allocation Agent by Malahil Ghauri</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial Black,Arial,sans-serif;background:#111827;color:#f9fafb;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(#facc1522 1px,transparent 1px),linear-gradient(90deg,#facc1522 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.glow{position:fixed;width:46vw;height:46vw;border-radius:50%;filter:blur(100px);opacity:.32;pointer-events:none;animation:drift 13s ease-in-out infinite alternate}
-.g1{background:#facc15;right:-14vw;top:-16vw}.g2{background:#38bdf8;left:-18vw;bottom:-22vw;animation-delay:-6s}
-@keyframes drift{to{transform:translate(-5vw,5vh) scale(1.14)}}
-main{position:relative;max-width:1160px;margin:auto;padding:30px 22px 72px}
-.top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#aeb8c6;font-size:13px;letter-spacing:.13em;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;padding:52px 0 30px}
-h1{font-size:clamp(44px,7vw,82px);line-height:.96;margin:0 0 16px}h1 em{font-style:normal;color:#facc15}
-.tag{font-size:clamp(19px,2.6vw,27px);line-height:1.45;color:#aeb8c6;margin:0}
-.scene{background:#1f2937dd;border:2px solid #facc1555;border-radius:6px;padding:20px;box-shadow:0 28px 70px #facc1530;animation:float 6s ease-in-out infinite}
-.scene svg{width:100%;height:auto;display:block}.scene p{text-align:center;font-weight:700;color:#facc15;margin:8px 0 2px;font-size:18px}
-@keyframes float{50%{transform:translateY(-8px)}}
-.dash{stroke-dasharray:14 10;animation:dash 2.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-48}}
-.pulse{transform-origin:center;animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}
-.spin{transform-origin:160px 155px;animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.tilt{transform-origin:160px 120px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{50%{transform:rotate(3deg)}}
-.rise{transform-origin:bottom;animation:rise 2.8s ease-in-out infinite}@keyframes rise{50%{transform:scaleY(.82)}}
-.scan{animation:scan 3.4s ease-in-out infinite}@keyframes scan{50%{transform:translateY(165px)}}
-.q{padding:24px;border-left:7px solid #38bdf8;background:#1f2937dd;border-radius:6px;font-size:19px;line-height:1.65}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin:26px 0}
-.card{padding:22px;background:#1f2937dd;border:1px solid #facc1544;border-top:7px solid var(--c);border-radius:6px;transition:.3s}
-.card:hover{transform:translateY(-7px) rotate(-.5deg);box-shadow:0 22px 48px #facc1533}
-.card span{color:#aeb8c6;text-transform:uppercase;letter-spacing:.1em;font-size:12px}.card strong{display:block;font-size:34px;margin:10px 0 6px;color:var(--c)}.card small{color:#aeb8c6;font-size:15px}
-h2{font-size:34px;margin:42px 0 18px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.step{padding:22px;border-radius:6px;background:linear-gradient(150deg,var(--c),#38bdf8);color:#fff;min-height:145px;transition:.3s}
-.step:hover{transform:translateY(-6px) scale(1.02)}.step b{font-size:42px;opacity:.55}.step h3{font-size:22px;margin:10px 0 0}
-table{width:100%;border-collapse:collapse;background:#1f2937dd;border-radius:6px;overflow:hidden}
-th,td{padding:16px;text-align:left;border-bottom:1px solid #facc1533}th{background:#facc15;color:#fff}tr:hover td{background:#38bdf818}
-.limit{margin-top:34px;padding:22px;border:2px dashed #f472b6;background:#1f2937dd;border-radius:6px;line-height:1.65}
-footer{margin-top:42px;color:#aeb8c6;line-height:1.7}footer a{color:#facc15;font-weight:700}
-.reveal{opacity:0;transform:translateY(24px);transition:.75s}.reveal.on{opacity:1;transform:none}
-@media(max-width:760px){.hero{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head><body><div class="glow g1"></div><div class="glow g2"></div><main>
-<div class="top"><span>Malahil Ghauri</span><span>BS Artificial Intelligence student</span><span>Measured results, honest limits</span></div>
-<section class="hero"><div><h1>Campaign Allocation Agent</h1><p class="tag">A hard lesson in what judges actually score.</p></div>
-<div class="scene"><svg viewBox="0 0 320 310" role="img" aria-label="bars illustration"><rect class="rise" x="35" y="160" width="34" height="70" rx="6" fill="#facc15" style="animation-delay:0.0s"/><rect class="rise" x="83" y="110" width="34" height="120" rx="6" fill="#38bdf8" style="animation-delay:0.15s"/><rect class="rise" x="131" y="135" width="34" height="95" rx="6" fill="#f472b6" style="animation-delay:0.3s"/><rect class="rise" x="179" y="65" width="34" height="165" rx="6" fill="#facc15" style="animation-delay:0.44999999999999996s"/><rect class="rise" x="227" y="25" width="34" height="205" rx="6" fill="#38bdf8" style="animation-delay:0.6s"/><rect class="rise" x="275" y="90" width="34" height="140" rx="6" fill="#f472b6" style="animation-delay:0.75s"/></svg><p>The score, and the lesson inside it</p></div></section>
-<section class="q reveal"><b>Research question.</b> What happens when a solver is correct looking but shows no agent orchestration, prompts, traces or evaluation?</section>
-<section class="grid reveal"><article class="card" style="--c:#facc15"><span>Final rank</span><strong>3963 / 4448</strong><small>honest result</small></article><article class="card" style="--c:#38bdf8"><span>Score</span><strong>32.3 / 100</strong><small>final</small></article><article class="card" style="--c:#f472b6"><span>Output CSV</span><strong>16.4 / 30</strong><small>strongest part</small></article><article class="card" style="--c:#facc15"><span>Lesson</span><strong>Show the work</strong><small>prompts, traces, evaluation</small></article></section>
-<h2 class="reveal">How it works</h2><section class="steps reveal"><article class="step" style="--c:#facc15"><b>01</b><h3>Read campaigns</h3></article><article class="step" style="--c:#38bdf8"><b>02</b><h3>Allocate budget</h3></article><article class="step" style="--c:#f472b6"><b>03</b><h3>Check constraints</h3></article><article class="step" style="--c:#facc15"><b>04</b><h3>Write the output</h3></article></section>
-<h2 class="reveal">Measured comparison</h2><section class="reveal"><table><tr><th>Method or set</th><th>Result</th><th>Reading</th></tr><tr><td>Transcript</td><td><b>0.6 of 10</b></td><td>Thin</td></tr><tr><td>Interview</td><td><b>11.7 of 30</b></td><td>Brief came late</td></tr><tr><td>Output CSV</td><td><b>16.4 of 30</b></td><td>Strongest</td></tr><tr><td>Code zip</td><td><b>3.6 of 30</b></td><td>No orchestration shown</td></tr></table></section>
-<section class="limit reveal"><b>Honest limits.</b> The low rank is reported plainly. PASS 500 of 500 was consistency, not correctness.</section>
-<footer>Built and measured by Malahil Ghauri, BS AI student at The Islamia University of Bahawalpur. Code, docs, claims ledger and reproduction notes live in the repository.<br>
-<a href="https://github.com/malahilghauri-design/hackerrank-campaign-allocation-agent">github.com/malahilghauri-design/hackerrank-campaign-allocation-agent</a></footer></main>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
-</body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Are the Campaigns Working? — Malahil Ghauri</title>
+<meta name="description" content="Deterministic campaign allocation agent for HackerRank Orchestrate, with the honest final rank and a measured synthetic comparison.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#ece7da;color:#1c2430;font-family:"Courier New",ui-monospace,monospace;line-height:1.55}
+a{color:#b3371c}.skip{position:absolute;left:-999px;top:0;background:#1c2430;color:#fff;padding:10px 16px;z-index:20}.skip:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid #b3371c;outline-offset:3px}
+nav{position:sticky;top:0;z-index:10;background:#1c2430;color:#ece7da}
+nav .in{max-width:1040px;margin:auto;display:flex;gap:20px;flex-wrap:wrap;align-items:center;padding:11px 20px}
+nav b{letter-spacing:.14em;text-transform:uppercase;font-size:14px}nav a{color:#f4c95d;text-decoration:none;font-size:14px;font-weight:700}
+main{max-width:1040px;margin:auto;padding:0 20px 70px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;padding:52px 0 10px;align-items:start}
+.kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#b3371c;font-weight:700}
+h1{font-family:Arial,Helvetica,sans-serif;font-weight:900;letter-spacing:-.02em;font-size:clamp(42px,7vw,72px);line-height:.98;margin:12px 0;text-transform:uppercase}
+.lede{font-size:17px;max-width:620px}
+.stamp{border:4px double #b3371c;color:#b3371c;padding:22px 18px;text-align:center;transform:rotate(2.5deg);background:#f5f0e2;animation:settle 1.2s ease both}
+@keyframes settle{from{transform:rotate(7deg) scale(1.12);opacity:0}to{transform:rotate(2.5deg) scale(1);opacity:1}}
+.stamp b{display:block;font-family:Arial,sans-serif;font-size:40px;line-height:1.05}
+.stamp span{letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:700}
+.ledger{border:2px solid #1c2430;background:#f5f0e2;margin:34px 0}
+.ledger div{display:flex;justify-content:space-between;gap:18px;padding:13px 18px;border-bottom:1px dashed #9a917c;flex-wrap:wrap}
+.ledger div:last-child{border-bottom:none}.ledger b{font-family:Arial,sans-serif}
+section{margin:54px 0}h2{font-family:Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;font-size:clamp(26px,4vw,36px);margin:0 0 8px}
+.sub{max-width:780px;color:#454e5c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+button{font:inherit;font-weight:700;cursor:pointer;border:2px solid #1c2430;background:#f5f0e2;color:#1c2430;padding:9px 16px;box-shadow:3px 3px 0 #1c2430;transition:transform .12s,box-shadow .12s}
+button:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #1c2430}
+button[aria-pressed="true"]{background:#1c2430;color:#f4c95d}
+.panel{border:2px solid #1c2430;background:#f5f0e2;padding:24px;box-shadow:7px 7px 0 #cbbfa2}
+.big{font-family:Arial,sans-serif;font-size:clamp(40px,7vw,64px);font-weight:900;line-height:1}
+.ci{position:relative;height:34px;margin:22px 0 6px;background:repeating-linear-gradient(90deg,#ddd3ba 0 1px,transparent 1px 10%)}
+.ci .range{position:absolute;top:12px;height:10px;background:#f4c95d;border:1.5px solid #1c2430;transition:left .5s,width .5s}
+.ci .point{position:absolute;top:4px;width:4px;height:26px;background:#b3371c;transition:left .5s}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:#6b6350}
+table{width:100%;border-collapse:collapse;background:#f5f0e2;font-size:14.5px}
+caption{text-align:left;font-weight:700;padding:10px 0}
+th,td{border:1.5px solid #1c2430;padding:11px 12px;text-align:left}th{background:#1c2430;color:#f4c95d;text-transform:uppercase;font-size:12.5px;letter-spacing:.06em}
+.wrap{overflow-x:auto;margin-top:20px}
+.sliders{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 30px;margin:10px 0 18px}
+label{font-weight:700;font-size:14px}input[type=range]{width:100%;accent-color:#b3371c;height:28px}
+.verdict{font-family:Arial,sans-serif;font-weight:900;font-size:clamp(34px,6vw,54px);letter-spacing:.02em}
+.verdict.scale{color:#17603c}.verdict.hold{color:#9a6a06}.verdict.stop{color:#b3371c}
+.bars{display:flex;align-items:flex-end;gap:8px;height:110px;margin:18px 0 4px;border-bottom:3px solid #1c2430;padding:0 6px}
+.bars i{flex:1;background:#31517a;animation:grow 2.6s ease-in-out infinite alternate;transform-origin:bottom}
+.bars i:nth-child(2n){background:#b3371c}.bars i:nth-child(3n){background:#d9a521}
+@keyframes grow{from{transform:scaleY(.72)}to{transform:scaleY(1)}}
+.limits{background:#1c2430;color:#ece7da;padding:28px}.limits h2{color:#f4c95d}.limits li{margin:9px 0}
+footer{border-top:2px solid #1c2430;padding-top:18px;font-size:14px;color:#454e5c}
+@media(max-width:760px){.hero,.sliders{grid-template-columns:1fr}.stamp{max-width:340px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Sections"><div class="in"><b>Orchestrate ledger</b><a href="#outcome">Outcome</a><a href="#comparison">Synthetic comparison</a><a href="#rules">Decision rules</a><a href="#limits">Limits</a></div></nav>
+<main id="main">
+<header class="hero"><div>
+<p class="kicker">HackerRank Orchestrate · December 2026</p>
+<h1>Are the campaigns working?</h1>
+<p class="lede">A deterministic, zero-model-call allocation agent. Code decides; untrusted notes are scanned for prompt injection and never change a decision. This page reports the result as it was, including the rank.</p>
+<div class="bars" aria-hidden="true"><i style="height:42%"></i><i style="height:68%"></i><i style="height:55%"></i><i style="height:86%"></i><i style="height:63%"></i><i style="height:97%"></i><i style="height:74%"></i><i style="height:50%"></i></div>
+<p class="scale"><span>budget in</span><span>allocation out, caps respected</span></p>
+</div>
+<div class="stamp" aria-label="Final rank 3963 of 4448, score 32.3 of 100"><span>Final rank</span><b>3,963 / 4,448</b><span>Score 32.3 / 100</span></div>
+</header>
+
+<section id="outcome"><h2>The outcome, on the record</h2>
+<div class="ledger">
+<div><span>Output CSV</span><b>16.4 / 30 — strongest part</b></div>
+<div><span>Interview</span><b>11.7 / 30</b></div>
+<div><span>Code zip</span><b>3.6 / 30 — no orchestration shown</b></div>
+<div><span>Transcript</span><b>0.6 / 10</b></div>
+<div><span>Scored run</span><b>500 requests, 0 model calls, 0 tokens, USD 0</b></div>
+<div><span>Consistency check</span><b>PASS 500 / 500</b></div>
+</div>
+<p class="sub"><strong>A consistency PASS is not a win.</strong> It means the output was internally consistent: headers, row count, budget reconciliation and caps. It does not mean the allocations were correct, and the final score says they largely were not judged so. The lesson recorded from this entry: prompts, traces, evaluation, usage and a speakable brief are required evidence, and a solver that hides its work scores like it did none.</p>
+</section>
+
+<section id="comparison"><h2>Separate synthetic study</h2>
+<p class="sub">Distinct from the scored run: a labelled synthetic evaluation, n = 600, seed 42, deciding SCALE, HOLD or STOP. Pick a method to see its accuracy and 95 percent bootstrap interval.</p>
+<div class="btns" role="group" aria-label="Method" id="mbtns"></div>
+<div class="panel" aria-live="polite">
+<p id="mname" style="margin:0;font-weight:700"></p>
+<p class="big" id="macc"></p>
+<div class="ci" aria-hidden="true"><div class="range" id="cirange"></div><div class="point" id="cipoint"></div></div>
+<p class="scale"><span>0.00</span><span id="cilabel"></span><span>1.00</span></p>
+<p id="mnote"></p></div>
+<div class="wrap"><table><caption>Synthetic comparison, n = 600, seed 42, from results/metrics.json</caption>
+<thead><tr><th>Method</th><th>Accuracy</th><th>95 percent bootstrap CI</th></tr></thead>
+<tbody>
+<tr><td>B0 ROAS threshold</td><td>0.7500</td><td>[0.7133, 0.7833]</td></tr>
+<tr><td>B1 CTR threshold</td><td>0.3417</td><td>[0.3067, 0.3817]</td></tr>
+<tr><td>P1 composite, no difference-in-differences</td><td>0.5283</td><td>[0.4917, 0.5667]</td></tr>
+<tr><td>P2 composite plus DiD guardrails</td><td>0.8367</td><td>[0.8050, 0.8650]</td></tr>
+</tbody></table></div>
+<p class="sub">Negative result, kept visible: removing incremental-lift evidence (P1) drops accuracy to 0.5283, below the simple ROAS threshold. Clicks alone (B1, 0.3417) are worse than useless as a decision rule here.</p>
+</section>
+
+<section id="rules"><h2>Try the frozen decision rule</h2>
+<p class="sub">The synthetic study's agent, exactly as coded. Composite score weights: ROAS 0.45, conversion rate 0.20, DiD lift 0.25, volume confidence 0.10. Move the inputs; the verdict follows the shipped thresholds, nothing else.</p>
+<div class="panel">
+<div class="sliders">
+<div><label for="roas">ROAS <span id="roasv"></span></label><input type="range" id="roas" min="0" max="4" step="0.05" value="3"></div>
+<div><label for="cvr">Conversion rate <span id="cvrv"></span></label><input type="range" id="cvr" min="0" max="0.12" step="0.002" value="0.1"></div>
+<div><label for="did">DiD lift <span id="didv"></span></label><input type="range" id="did" min="-0.4" max="0.5" step="0.01" value="0.3"></div>
+<div><label for="imp">Impressions <span id="impv"></span></label><input type="range" id="imp" min="0" max="100000" step="500" value="10000"></div>
+</div>
+<div aria-live="polite"><p class="verdict" id="verdict"></p><p id="reason"></p><p id="score"></p></div>
+<p class="sub">Rules: under 100 impressions holds for volume. SCALE needs ROAS at least 1.8, DiD lift above 0.05 and score at least 0.62. STOP fires on ROAS below 0.9 or DiD lift below −0.10. Everything else holds. Injection text in notes is flagged and ignored.</p>
+</div>
+</section>
+
+<section id="limits" class="limits"><h2>Honest limits</h2><ul>
+<li>Final rank 3,963 of 4,448 with score 32.3 of 100. Reported plainly, not reframed.</li>
+<li>The synthetic n = 600 study is not the scored dataset. Its labels come from the generator that also shaped the features, so 0.8367 does not transfer to real campaigns.</li>
+<li>The real HackerRank dataset and exact output schema were not verified during development because the problem page required login.</li>
+<li>Zero model calls means fully reproducible offline, and also that no agent orchestration was demonstrated. That absence cost marks.</li>
+<li>Three unit assertions cover SCALE, STOP and injection flagging. That is thin coverage, stated as such.</li>
+</ul></section>
+<footer>Malahil Ghauri, BS Artificial Intelligence, Islamia University of Bahawalpur. Evidence in results/metrics.json, results/comparison.csv, docs/CLAIMS_LEDGER.md and the submission evaluation and usage reports. <a href="https://github.com/malahilghauri-design/hackerrank-campaign-allocation-agent">Repository</a></footer>
+</main>
+<script>
+"use strict";
+const methods=[
+{n:"B0 ROAS threshold",a:0.75,lo:0.7133,hi:0.7833,note:"One ratio, two cut points: scale at ROAS 1.8, stop below 0.9. A respectable baseline."},
+{n:"B1 CTR threshold",a:0.3417,lo:0.3067,hi:0.3817,note:"Click-through rate alone. The worst rule tested, well below the ROAS baseline."},
+{n:"P1 composite, no DiD",a:0.5283,lo:0.4917,hi:0.5667,note:"The composite with lift evidence removed. It collapses below B0: the guardrail was carrying the method."},
+{n:"P2 composite plus DiD guardrails",a:0.8367,lo:0.805,hi:0.865,note:"The shipped rule. Best on this synthetic set, with the generator caveat stated in the limits."}];
+const mb=document.getElementById("mbtns");
+function setMethod(i){const m=methods[i];[...mb.children].forEach((c,j)=>c.setAttribute("aria-pressed",String(i===j)));
+document.getElementById("mname").textContent=m.n;
+document.getElementById("macc").textContent=m.a.toFixed(4);
+const r=document.getElementById("cirange");r.style.left=(m.lo*100)+"%";r.style.width=((m.hi-m.lo)*100)+"%";
+document.getElementById("cipoint").style.left="calc("+(m.a*100)+"% - 2px)";
+document.getElementById("cilabel").textContent="95 percent CI ["+m.lo.toFixed(4)+", "+m.hi.toFixed(4)+"]";
+document.getElementById("mnote").textContent=m.note;}
+methods.forEach((m,i)=>{const b=document.createElement("button");b.type="button";b.textContent=m.n.split(" ")[0]+" "+m.n.split(" ").slice(1,3).join(" ");
+b.setAttribute("aria-pressed",String(i===3));b.addEventListener("click",()=>setMethod(i));mb.appendChild(b);});
+setMethod(3);
+const ids=["roas","cvr","did","imp"];
+function decide(){const roas=+document.getElementById("roas").value,cvr=+document.getElementById("cvr").value,
+did=+document.getElementById("did").value,imp=+document.getElementById("imp").value;
+document.getElementById("roasv").textContent=roas.toFixed(2);
+document.getElementById("cvrv").textContent=cvr.toFixed(3);
+document.getElementById("didv").textContent=did.toFixed(2);
+document.getElementById("impv").textContent=imp.toLocaleString("en-US");
+const score=0.45*Math.min(roas/3,1)+0.20*Math.min(cvr/0.08,1)+0.25*Math.max(0,Math.min((did+0.2)/0.6,1))+0.10*Math.min(Math.log10(imp+1)/5,1);
+let v,why;
+if(imp<100){v="HOLD";why="Insufficient reliable volume.";}
+else if(roas>=1.8&&did>0.05&&score>=0.62){v="SCALE";why="Profitable with positive incremental lift.";}
+else if(roas<0.9||did<-0.10){v="STOP";why="Unprofitable or negative incremental lift.";}
+else{v="HOLD";why="Mixed evidence: keep budget and collect more data.";}
+const el=document.getElementById("verdict");el.textContent=v;el.className="verdict "+v.toLowerCase();
+document.getElementById("reason").textContent=why;
+document.getElementById("score").textContent="Composite score "+score.toFixed(4)+" (SCALE needs at least 0.62, with ROAS and lift conditions).";}
+ids.forEach(id=>document.getElementById(id).addEventListener("input",decide));decide();
+</script></body></html>
